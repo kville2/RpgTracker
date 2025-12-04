@@ -1,0 +1,6 @@
+@RpgTracker_HostAddress = http://localhost:5299
+
+GET {{RpgTracker_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
